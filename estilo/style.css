@@ -1,0 +1,206 @@
+@charset "utf-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0b0b12; /* Fundo dark moderno */
+    color: #f1f1f6;
+    display: flex;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* BARRA LATERAL (SIDEBAR) */
+.sidebar {
+    width: 30%;
+    background: rgba(20, 20, 35, 0.6);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.profile-header h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    background: linear-gradient(45deg, #ff4b23, #9b01b6); /* Degradê Globo */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+}
+
+.profile-header p {
+    font-size: 0.95rem;
+    color: #a0a0b5;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.tag {
+    display: inline-block;
+    background: linear-gradient(90deg, #ff4b23, #9b01b6);
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-top: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.dream-box {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-left: 4px solid #6b027d;
+    transition: all 0.3s ease;
+}
+
+.dream-box h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: #6b027d;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.dream-box p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #d1d1e0;
+}
+
+.dream-box:hover{
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.04);
+    border-color: #6b027d;
+}
+
+/* CONTEÚDO PRINCIPAL (PAINEL DIREITO) */
+.main-content {
+    width: 70%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    overflow-y: auto;
+}
+
+.section-title {
+    font-size: 1.2rem;
+    color: #f1f1f6;
+    margin-bottom: 20px;
+    padding-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50px;
+    height: 3px;
+    background: #ff4b23;
+    border-radius: 2px;
+}
+
+/* GRID DE CARDS DA TRAJETÓRIA */
+.grid-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.04);
+    border-color: rgba(255, 43, 35, 0.3);
+}
+
+.card h4 {
+    color: #ff4b23;
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.card p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #b8b8c7;
+}
+
+/* BLOCO DE VALORES E IA */
+.highlight-box {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transition: all 0.3s ease;
+}
+
+.highlight-box:hover{
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.04);
+    border-color: #05a3c6;
+}
+
+.highlight-item h4 {
+    color: #05a3c6; /* Um tom azul tech para destacar a IA */
+    margin-bottom: 8px;
+    font-size: 1.05rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.highlight-item p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #b8b8c7;
+}
+
+/* CONTAINER FINAL DE CONEXÃO GLOBO */
+.footer-connection {
+    background: linear-gradient(135deg, rgba(255, 75, 35, 0.15) 0%, rgba(188, 0, 221, 0.15) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: auto;
+}
+
+.footer-connection h3 {
+    color: #fff;
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.footer-connection p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #e2e2ec;
+}
